@@ -20,7 +20,7 @@
     "@opentelemetry/exporter-trace-otlp-http": "^0.218.0",
     "@prisma/client": "^5.22.0",
     "hono": "^4.7.10",
-    "ioredis": "^5.6.1",
+    "ioredis": "^6.0.0",
     "pg": "^8.16.0"
   },
   "devDependencies": {
